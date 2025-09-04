@@ -1,0 +1,73 @@
+body {
+background-color: #dcdcdc; 
+margin: 0;
+padding: 20px;
+font-family: Arial, sans-serif; 
+}
+
+h1 {
+color: blue;
+font-size: 2rem;
+margin-bottom: 1rem;
+}
+
+main p {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+margin: 0 0 1rem 0;
+}
+
+ul {
+color: green; 
+font-weight: bold; 
+list-style-type: disc;
+margin-left: 20px;
+}
+
+
+ul li {
+margin-bottom: 10px; 
+}
+
+
+img {
+width: 300px; 
+border: 2px solid black;
+border-radius: 10px; 
+}
+
+
+.caixa {
+background-color: lightblue; 
+text-align: center; 
+margin: 20px auto; 
+padding: 15px;
+border-radius: 8px;
+width: 80%;
+}
+
+
+
+table {
+width: 80%;
+border-collapse: collapse;
+margin: 20px auto;
+font-family: "Courier New", monospace;
+}
+
+
+table, th, td {
+border: 1px solid black;
+}
+
+
+th {
+background-color: #add8e6; 
+padding: 8px;
+}
+
+
+td {
+padding: 8px;
+text-align: center;
+}
